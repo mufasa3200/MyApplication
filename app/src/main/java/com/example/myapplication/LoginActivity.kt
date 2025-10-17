@@ -16,6 +16,7 @@ class LoginActivity : AppCompatActivity() {
         setContentView(R.layout.activity_login)
         val etUsername: EditText = findViewById(R.id.et_username)
         val btnLogin: Button = findViewById(R.id.btn_login)
+        val btnDaftar: Button = findViewById(R.id.btn_daftar)
 
         btnLogin.setOnClickListener {
             val username = etUsername.text.toString()
@@ -23,6 +24,11 @@ class LoginActivity : AppCompatActivity() {
             intent.putExtra("EXTRA_USERNAME", username)
             startActivity(intent)
         }
+
+        btnDaftar.setOnClickListener {
+            val intent = Intent(this, RegisterActivity::class.java)
+        }
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
