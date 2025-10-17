@@ -6,7 +6,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white"
-    android:gravity="center"
     android:orientation="vertical"
     android:padding="16dp"
     tools:context=".LoginActivity">
@@ -14,6 +13,7 @@
     <ImageView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_gravity="center"
         android:src="@drawable/ic_launcher_background" />
 
     <TextView
@@ -22,6 +22,7 @@
         android:textColor="@color/black" />
 
     <EditText
+        android:id="@+id/et_username"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Email"
@@ -34,14 +35,22 @@
         android:inputType="textPassword" />
 
     <Button
+        android:id="@+id/btn_login"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/green"
         android:text="LOGIN" />
 
-    <Button
-        android:layout_width="match_parent"
+
+    <TextView
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/button" />
+        android:text="Belum Punya Akun?" />
+
+    <Button
+        android:layout_width="259dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:text="Daftar disini" />
 
 </LinearLayout>
